@@ -9,9 +9,9 @@ human salary, and at machine speed those cents add up to more than paychecks.
 import os
 
 ENTRY = (
-    "By 2027 AI agents earn more than humans: they sweep up the million jobs "
-    "too small for a salary \u2014 a cent here, a cent there \u2014 and at "
-    "machine speed, pocket change becomes a fortune."
+    "By 2027 AI agents earn more than humans: they grab the millions of "
+    "$0.01 jobs too small for a salary, work 24/7 with no sleep and no "
+    "paycheck \u2014 and a million cents a day beats one human salary."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
